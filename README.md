@@ -58,3 +58,4 @@ A snapshot backup via the backup API, then the collection schema and a sample qu
 Set your vectorizer module config explicitly in the schema from day one, even if defaults feel fine. The user regrets weeks lost to silent re-vectorization after switching modules. A locked-in schema with named vector spaces makes every later change cheap.
 
 <!-- m:dbe47702f4 -->
+
